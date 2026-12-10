@@ -19,7 +19,7 @@ Writes the line to `/output/entry.txt`.
 
 ## The line
 
-> Eat while it's hot, your rice is getting cold — I've said it ten thousand times and I'll say it ten thousand more.
+> Eat it while it's hot, the rice is getting cold — I said it when you were seven, I say it now, and I'll say it when you're seventy.
 
 ---
 
